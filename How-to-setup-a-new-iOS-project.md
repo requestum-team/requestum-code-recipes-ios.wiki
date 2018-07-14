@@ -55,7 +55,7 @@ end
 
 10. Add `Fabric` with `Crashlytics` via Cocoapods, create an app in `Requestum Fabric Organization`
 
-11. Add needed `Basic classes` from code recipes repository. <br>
+11. Add needed `Basic classes` from  https://github.com/akovalov/requestum-code-recipes-ios <br>
 Call `App.setup()` in AppDelegate didFinishLaunching
 Add Resources/Localization/Alerts.string for AlertsManager and follow strings Localization in the same style
 

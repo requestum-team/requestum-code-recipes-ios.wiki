@@ -49,13 +49,13 @@ target 'HelloWorld' do
 end
 ```
 
-8. Add `SwiftLint` https://github.com/akovalov/requestum-code-recipes-ios/tree/master/SwiftLint
+8. Add `SwiftLint` https://github.com/requestum-team/requestum-code-recipes-ios/tree/master/SwiftLint
 
 9. Add `R.swift` https://github.com/mac-cain13/R.swift
 
 10. Add `Fabric` with `Crashlytics` via Cocoapods, create an app in `Requestum Fabric Organization`
 
-11. Add needed `Basic classes` from  https://github.com/akovalov/requestum-code-recipes-ios <br>
+11. Add needed `Basic classes` from  https://github.com/requestum-team/requestum-code-recipes-ios <br>
 Call `App.setup()` in AppDelegate didFinishLaunching <br>
 Add Resources/Localization/Alerts.string for AlertsManager and follow strings Localization in the same style
 

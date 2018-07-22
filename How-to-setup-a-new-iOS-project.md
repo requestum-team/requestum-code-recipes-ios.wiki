@@ -8,6 +8,7 @@ Organization Identifier: com.requestum
 Language: Swift
 Leave checkboxes empty for Use Core Data, Include Unit Tests, Include UI Tests
 ```
+It is preferred to set production client's organization and bundle id initially. If not, it will be needed to move later.
 
 2. A project should be inside the repository root folder without extra folders
 ```

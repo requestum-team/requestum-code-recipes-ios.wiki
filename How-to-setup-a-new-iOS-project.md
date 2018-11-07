@@ -61,3 +61,5 @@ Call `App.setup()` in AppDelegate didFinishLaunching <br>
 Add Resources/Localization/Alerts.string for AlertsManager and follow strings Localization in the same style
 
 12. `Run` app, make sure everything is ok
+
+13. Setup `Fastlane` for beta / prod build and upload on Crashlytics, and for snapshots to test UI
